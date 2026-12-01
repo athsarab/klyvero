@@ -18,7 +18,7 @@ export default function Home() {
       <Navigation />
       <HeroSection />
       <FeaturesSection />
-      <HomeShowcase />
+      <HomeShowcase /> 
       <HowItWorksSection />
       <InfrastructureSection />
       <MetricsSection />
