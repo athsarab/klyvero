@@ -19,7 +19,7 @@ export const metadata: Metadata = {
       "Illustrative project concepts showing how Klyvero approaches useful digital experiences.",
     images: socialPreviewImage ? [socialPreviewImage] : undefined,
   },
-};
+}; 
 
 export default function Page() {
   return <PortfolioPage />;
