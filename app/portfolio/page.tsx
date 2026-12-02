@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: socialPreviewImage ? "summary_large_image" : "summary",
-    title: "Klyvero Portfolio",
+    title: "Klyvero Portfolio", 
     description:
       "Illustrative project concepts showing how Klyvero approaches useful digital experiences.",
     images: socialPreviewImage ? [socialPreviewImage] : undefined,
